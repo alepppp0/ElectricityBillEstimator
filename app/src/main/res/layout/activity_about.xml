@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="20dp"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Student Photo from res/drawable/profile_pic.png -->
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/profile_pic"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="FULL NAME: MUHAMMAD ALIFF FIQRI BIN MUHAMMAD NADZRI"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#212121" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Student ID: 2024406298"
+            android:textSize="15sp"
+            android:textColor="#212121"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Course: ICT602 - Mobile Technology and Development"
+            android:textSize="14sp"
+            android:textColor="#212121"
+            android:layout_marginTop="4dp" />
+
+        <!-- Clickable GitHub URL -->
+        <TextView
+            android:id="@+id/tvGithubUrl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="https://github.com/alepppp0/ElectricityBillEstimator.git"
+            android:textColor="#0D47A1"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_marginTop="10dp" />
+
+        <!-- Detailed Instructions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="HOW TO USE THIS APPLICATION"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="1. Select the billing month from the dropdown list.\n2. Enter electricity units used between 1 and 1000 kWh.\n3. Drag the slider to select your rebate percentage (0% - 5%).\n4. Tap 'Calculate &amp; Save Bill' to view charges and store the record.\n5. Tap 'Saved Bills' to view your monthly history. Click any item to inspect full details, edit values, or delete the record."
+                android:lineSpacingExtra="4dp"
+                android:textColor="#212121"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btnBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="BACK"
+            android:backgroundTint="#0D47A1"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>
